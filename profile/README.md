@@ -1,6 +1,6 @@
 <h1 align="center"><img height="36" src="https://about.bofe.app/icon.svg"/>&nbsp;<b>Bofe</b></h1>
 
-<p align="center">Free and open-source cloud storage designed for privacy and user control.</p>
+<p align="center">Free and open-source cloud storage platform designed for privacy and user control.</p>
 
 ## What Bofe offers
 
